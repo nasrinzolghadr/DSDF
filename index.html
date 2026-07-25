@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>AI Art Studio</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<section id="home">
+<h1>🎨 AI Art Studio</h1>
+<p>استودیو خلاقیت و نقاشی دیجیتال</p>
+<button onclick="showCanvas()">شروع نقاشی</button>
+</section>
+
+<section id="canvasPage" class="hidden">
+<div class="tools">
+<input id="color" type="color" value="#ff3366">
+<input id="size" type="range" min="2" max="50" value="10">
+<button onclick="clearCanvas()">پاک کردن</button>
+<button onclick="saveDrawing()">ذخیره</button>
+</div>
+<canvas id="paint"></canvas>
+<div id="gallery"></div>
+</section>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

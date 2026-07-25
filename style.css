@@ -1,0 +1,7 @@
+body{font-family:tahoma;background:#f3f1ff;margin:0;color:#333}
+.app{text-align:center;padding:20px}
+button{background:#6c5ce7;color:white;border:0;border-radius:25px;padding:14px 25px;font-size:16px}
+canvas{background:#fff;border-radius:25px;width:95%;max-width:600px;height:450px;touch-action:none}
+.tools{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:20px}
+.hidden{display:none}
+#gallery img{width:100px;border-radius:15px;margin:10px}
